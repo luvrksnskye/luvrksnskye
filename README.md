@@ -1,22 +1,6 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="./assetslog/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assetslog/banner-light.png">
-  <img src="./assetslog/banner-dark.png" width="800" alt="Skye — digital girl, developer & artist">
-</picture>
-
-
-<a href="https://luvrksknskyejourney.org/"><img src="./assetslog/btn-website.png" width="160" alt="Website"></a>
-&nbsp;
-<a href="https://www.youtube.com/@Luvrksn_Skye"><img src="./assetslog/btn-youtube.png" width="160" alt="YouTube"></a>
-&nbsp;
-<a href="https://ko-fi.com/luvrksnskye"><img src="./assetslog/btn-kofi.png" width="160" alt="Ko-fi"></a>
-&nbsp;
-<a href="#-works"><img src="./assetslog/btn-works.png" width="160" alt="Works"></a>
-&nbsp;
-<a href="mailto:luvrksnskyedev@icloud.com"><img src="./assetslog/btn-contact.png" width="160" alt="Contact"></a>
 
 <br><br>
 
@@ -76,24 +60,6 @@ I'm currently working on both personal and professional projects. I'm a concept 
   <a href="https://github.com/luvrksnskye/BlenderResources-ShadersStudies" target="_blank">
     <img src="./assetslog/SimpleBanner.png" alt="image-banner" width="500">
   </a>
-
-</div>
-
----
-
-<summary><h3>✦ ݁˖ Gallery · renders & art</h3></summary>
-
-<br>
-<div align="center">
-
-<img src="./assetslog/art-01.png" width="300" alt="">
-<img src="./assetslog/art-02.png" width="300" alt="">
-<img src="./assetslog/art-03.png" width="300" alt="">
-<img src="./assetslog/art-04.png" width="300" alt="">
-
-<br><br>
-<sub>more at my social media!</a></sub>
-
 </div>
 
 
