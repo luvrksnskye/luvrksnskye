@@ -40,7 +40,7 @@ I'm currently working on both personal and professional projects. I'm a concept 
 
 <div align="center">
 
-  <a href="https://github.com/luvrksnskye/BlenderResources-ShadersStudies" target="_blank">
+  <a href="https://github.com/luvrksnskye/GodotResources-ShadersLibrary" target="_blank">
     <img src="./assetslog/banner.png" alt="image-banner" width="500">
   </a>
   
