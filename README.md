@@ -37,18 +37,15 @@ I'm currently working on both personal and professional projects. I'm a concept 
 
 <h3 id="-works">✦ ݁˖ Works</h3>
 
-<table>
-<tr>
-<td width="50%" align="center">
-  <a href="#">
-    <img src="./assetslog/card-01.png" width="400" alt="">
+
+<div align="center">
+
+  <a href="https://github.com/luvrksnskye/BlenderResources-ShadersStudies" target="_blank">
+    <img src="./assetslog/banner.png" alt="image-banner" width="500">
   </a>
-  <br><b> Godot Shader Studies</b>
-  <br><sub></sub>
-</td>
-</tr>
-<tr>
-</table>
+  
+</div>
+
 
 <img src="./assetslog/divider.png" width="800" alt="">
 
