@@ -8,7 +8,7 @@
 
 </div>
 
-<img src="./assetslog/divider.png" width="800" alt="">
+---
 
 <img src="./assetslog/rain.png" align="right" width="160" alt="">
 
@@ -32,7 +32,7 @@ I'm currently working on both personal and professional projects. I'm a concept 
 
 <br clear="right">
 
-<img src="./assetslog/divider.png" width="800" alt="">
+---
 
 
 <h3 id="-works">✦ ݁˖ Works</h3>
@@ -47,7 +47,7 @@ I'm currently working on both personal and professional projects. I'm a concept 
 </div>
 
 
-<img src="./assetslog/divider.png" width="800" alt="">
+---
 
 
 ## 📌 Pinned Repository
@@ -60,7 +60,7 @@ I'm currently working on both personal and professional projects. I'm a concept 
 </div>
 
 
-<img src="./assetslog/divider.png" width="800" alt="">
+---
 
 
 ### ✦ ݁˖ My Skills
@@ -89,7 +89,7 @@ I'm currently working on both personal and professional projects. I'm a concept 
 
 </details>
 
-<img src="./assetslog/divider.png" width="800" alt="">
+---
 
 
 <div align="center">
